@@ -15,3 +15,6 @@
 [submodule "upstream/komet-ui"]
 	path = upstream/komet-ui
 	url = https://github.com/KometTeam/Komet.git
+[submodule "maxgram/donor"]
+	path = maxgram/donor
+	url = https://github.com/TGX-Android/Telegram-X.git
